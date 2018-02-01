@@ -2,5 +2,5 @@ Welcome to the meal-planner wiki!
 
 Josh:
 
-[[Wireframes-Josh/About-route.jpg]]
+![](meal-planner/Wireframes - Josh/Full-wireframe.jpg)
 
