@@ -4,6 +4,5 @@
 
 Don't forget to check out our Wireframes page!
 
-# DB schema
-
-https://screenshots.firefox.com/GuCsOnoUBY64S2iV/localhost
+### DB schema
+https://screenshots.firefox.com/6GagM6m0sHMS0yfS/localhost
